@@ -1,0 +1,5 @@
+query,baseline_ms,indexed_ms,speedup_x,plan_before,plan_after
+Q1: Exact Name Lookup,5.959,0.0453,131.43,SCAN students,SEARCH students USING INDEX idx_students_name (name=?)
+Q2: Dept + CGPA Range,6.762,0.0785,86.18,SCAN students,SEARCH students USING COVERING INDEX idx_students_dept_cgpa (department=? AND cgpa>?)
+Q3: Foreign-Key Join,13.0616,0.0416,313.68,SEARCH s USING INTEGER PRIMARY KEY (rowid=?) -> SCAN e,SEARCH s USING INTEGER PRIMARY KEY (rowid=?) -> SEARCH e USING INDEX idx_enrollments_student_id (student_id=?)
+Q4: Leading Wildcard Trap,7.3213,7.6711,0.95,SCAN students,SCAN students

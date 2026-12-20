@@ -6,9 +6,8 @@ A Python benchmarking suite measuring how single-column, composite, covering, an
 
 ## Experimental Environment & Methodology
 
-### Hardware & Software
+### Software Environment
 - **Operating System:** Windows 11
-- **Hardware:** [Fill in your CPU model, RAM, and SSD/HDD — e.g., Intel Core i5 / 16 GB RAM / NVMe SSD]
 - **Runtime:** Python `3.14.10` standard library `sqlite3` (SQLite `3.50.4`, zero external dependencies)
 
 ### SQLite Engine & Cache Settings
